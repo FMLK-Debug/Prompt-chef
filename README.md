@@ -54,7 +54,7 @@ The tests run `app.js` against a stubbed DOM with plain Node (no dependencies),
 so the flavor rules are executable specs:
 
 ```bash
-node test/prompt-chef.test.js   # 74 assertions, no npm install required
+node test/prompt-chef.test.js   # 81 assertions, no npm install required
 ```
 
 ### Ingredients

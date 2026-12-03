@@ -185,7 +185,7 @@ dependencies:
 
 ```bash
 node test/prompt-chef.test.js
-# 74 passed, 0 failed
+# 81 passed, 0 failed
 ```
 
 The tests cover prompt composition order, whitespace normalisation, flavour

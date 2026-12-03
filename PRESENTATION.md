@@ -98,11 +98,11 @@ What the model does not know:
 | 😐 Bland | Empty pot, no task, or too few ingredients |
 
 - The meter **explains** its verdict ("3 ingredients, 41 words…")
-- Rules are **unit tested** — 74 assertions, zero dependencies
+- Rules are **unit tested** — 81 assertions, zero dependencies
 
 **Speaker note:**
 > "The important part is that the meter never just says 'bad'. It tells you what
-> is missing. And the rules are covered by 74 automated tests, so the behaviour
+> is missing. And the rules are covered by 81 automated tests, so the behaviour
 > cannot silently change. We can run the tests live if you want."
 
 ---

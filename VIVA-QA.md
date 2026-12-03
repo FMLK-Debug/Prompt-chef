@@ -93,7 +93,7 @@ higher. It is a model setting, so it is outside the prompt itself.
 
 ### 11. How do you know your app works?
 
-The rules are unit tested: 74 assertions run in plain Node with no
+The rules are unit tested: 81 assertions run in plain Node with no
 dependencies. They cover prompt composition order, whitespace handling, flavour
 thresholds, cookbook persistence, corrupted storage, HTML escaping, clipboard
 fallbacks, and the random generator. We can run
